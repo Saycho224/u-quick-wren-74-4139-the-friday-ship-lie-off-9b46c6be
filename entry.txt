@@ -1,0 +1,1 @@
+Rollback is one click away and I've never needed it, so this Friday deploy is already tested.
